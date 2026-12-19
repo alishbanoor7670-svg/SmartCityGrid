@@ -1,0 +1,50 @@
+18 31
+CMH_Hospital H
+Holy_Family_Hospital H
+Benazir_Bhutto_Hospital H
+FBCEW_College N
+PAF_Nur_Khan_Base N
+Saddar_Market N
+Raja_Bazaar N
+Committee_Chowk N
+Chandni_Chowk N
+Faizabad_Interchange N
+Rawalpindi_Station N
+Cricket_Stadium N
+Bahria_Town_Gate N
+DHA_Gate N
+Metro_Station_Shamsabad N
+University_Campus N
+City_Park N
+Airport_Terminal N
+CMH_Hospital Saddar_Market 2.4
+CMH_Hospital Committee_Chowk 3.1
+CMH_Hospital Cricket_Stadium 4.5
+Holy_Family_Hospital Raja_Bazaar 1.8
+Holy_Family_Hospital Committee_Chowk 2.2
+Holy_Family_Hospital Rawalpindi_Station 3.3
+Benazir_Bhutto_Hospital Chandni_Chowk 2.0
+Benazir_Bhutto_Hospital Faizabad_Interchange 3.6
+Benazir_Bhutto_Hospital City_Park 2.7
+Saddar_Market Raja_Bazaar 1.5
+Saddar_Market Committee_Chowk 1.9
+Saddar_Market Rawalpindi_Station 2.8
+Raja_Bazaar Committee_Chowk 1.2
+Committee_Chowk Chandni_Chowk 2.5
+Chandni_Chowk Faizabad_Interchange 3.4
+Chandni_Chowk City_Park 1.6
+Faizabad_Interchange Metro_Station_Shamsabad 2.9
+Faizabad_Interchange University_Campus 4.2
+Metro_Station_Shamsabad University_Campus 2.6
+Metro_Station_Shamsabad Bahria_Town_Gate 5.1
+University_Campus City_Park 3.8
+Cricket_Stadium Rawalpindi_Station 2.1
+Cricket_Stadium FBCEW_College 3.7
+PAF_Nur_Khan_Base FBCEW_College 1.4
+PAF_Nur_Khan_Base Airport_Terminal 2.3
+PAF_Nur_Khan_Base Rawalpindi_Station 4.4
+Airport_Terminal DHA_Gate 3.2
+Airport_Terminal Cricket_Stadium 4.8
+DHA_Gate Bahria_Town_Gate 3.9
+DHA_Gate Metro_Station_Shamsabad 4.6
+FBCEW_College Rawalpindi_Station 3.0
